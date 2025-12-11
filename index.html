@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Argumentos</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f7f9;
+            color: #333;
+            text-align: center;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px 60px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            max-width: 700px; /* AUMENTADO: Mais largura para o container */
+            margin: 80px auto 20px auto;
+        }
+        h1 {
+            color: #1a73e8;
+            margin-bottom: 40px;
+            font-size: 2.2em;
+        }
+        .btn-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px; /* AUMENTADO: Mais espaço entre botões */
+            margin-bottom: 40px;
+        }
+        .main-btn {
+            padding: 18px 35px; /* AUMENTADO: Mais preenchimento vertical e horizontal */
+            text-decoration: none;
+            color: white;
+            font-size: 1.2em; /* AUMENTADO: Fonte maior */
+            font-weight: bold;
+            border-radius: 10px; /* Borda mais arredondada */
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Sombra mais destacada */
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .main-btn:hover {
+            transform: translateY(-3px); /* Efeito hover mais pronunciado */
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+        /* Cores existentes */
+        .vendas-btn { background-color: #28a745; }
+        .vendas-btn:hover { background-color: #1e7e34; }
+        .retencao-btn { background-color: #dc3545; }
+        .retencao-btn:hover { background-color: #c82333; }
+        .procedimentos-btn {
+            background-color: #ffc107;
+            color: #333;
+        }
+        .procedimentos-btn:hover {
+            background-color: #e0a800;
+        }
+        
+        /* Estilos do Relógio Atualizados */
+        .clock-container {
+            margin-top: 20px;
+            padding: 20px;
+            border-top: 1px solid #eee;
+        }
+        .date-label {
+            font-size: 1.1em; /* Fonte maior para a data */
+            color: #555;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        #brasilia-date {
+            font-size: 1.2em;
+            color: #333;
+            margin-bottom: 15px;
+            display: block;
+        }
+        #brasilia-clock {
+            font-size: 2.5em; /* Fonte do relógio bem maior */
+            font-weight: bold;
+            color: #007bff; /* Cor azul destacada */
+            letter-spacing: 2px;
+            background-color: #e6f0ff; /* Fundo suave */
+            padding: 15px 25px;
+            border-radius: 8px;
+            display: inline-block;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>📚 Apoio de Argumentos e Frases</h1>
+
+        <div class="btn-list">
+            
+            <a href="argumentos_vendas.html" class="main-btn vendas-btn">
+                🎯 Argumentos de Vendas (PS/Prospecção)
+            </a>
+
+            <a href="argumentos_retencao.html" class="main-btn retencao-btn">
+                🔒 Argumentos de Retenção (Central do Aluno)
+            </a>
+            
+            <a href="procedimentos_aluno.html" class="main-btn procedimentos-btn">
+                📄 Procedimentos (Central do Aluno)
+            </a>
+            
+        </div>
+        
+        <div class="clock-container">
+            <div class="date-label">Horário Atual de Brasília (BRT/BRST)</div>
+            <div id="brasilia-date"></div>
+            <div id="brasilia-clock"></div>
+        </div>
+    </div>
+    
+    <script>
+        function updateBrasiliaTime() {
+            const now = new Date();
+            
+            // Opções para o Fuso Horário de São Paulo (Brasília)
+            const timeOptions = {
+                timeZone: 'America/Sao_Paulo',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: false
+            };
+
+            // Opções para o Dia e Data
+            const dateOptions = {
+                timeZone: 'America/Sao_Paulo',
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            };
+            
+            // Formata a Hora
+            const brasiliaTime = now.toLocaleTimeString('pt-BR', timeOptions);
+            
+            // Formata o Dia e Data
+            const brasiliaDate = now.toLocaleDateString('pt-BR', dateOptions);
+            
+            // Atualiza os elementos no HTML
+            document.getElementById('brasilia-date').textContent = brasiliaDate.charAt(0).toUpperCase() + brasiliaDate.slice(1); // Capitaliza a primeira letra
+            document.getElementById('brasilia-clock').textContent = brasiliaTime;
+        }
+
+        // Atualiza a hora imediatamente e depois a cada segundo
+        updateBrasiliaTime();
+        setInterval(updateBrasiliaTime, 1000);
+    </script>
+
+</body>
+</html>

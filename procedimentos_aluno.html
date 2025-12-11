@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procedimentos - Central do Aluno</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #e6f0ff; /* Fundo mais suave */
+            color: #333;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            max-width: 900px;
+            margin: 30px auto;
+        }
+        h1 {
+            color: #1a73e8;
+            border-bottom: 3px solid #ffc107;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h2 {
+            color: #007bff;
+            margin-top: 30px;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        h3 {
+            color: #28a745;
+            margin-top: 25px;
+        }
+        .nav-btn-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f4ff;
+        }
+        .nav-btn {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        .nav-btn:hover {
+            background-color: #0056b3;
+        }
+        .content-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+        p, ul {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .alert {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #ffc107;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        .link-access {
+            font-style: italic;
+            color: #dc3545;
+            font-weight: bold;
+        }
+        .example-box {
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+            white-space: pre-wrap;
+            text-align: left;
+            border: 1px solid #ccc;
+        }
+        .back-to-top {
+            display: block;
+            text-align: right;
+            margin-top: 20px;
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        .back-to-top:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="nav-btn" style="float: left; margin-bottom: 20px; background-color: #6c757d;">
+            &larr; Voltar para o Menu Principal
+        </a>
+        <div style="clear: both;"></div>
+
+        <h1>📄 Procedimentos - Central do Aluno</h1>
+
+        <div class="nav-btn-container">
+            <a href="#acesso" class="nav-btn">Acesso & Ferramentas</a>
+            <a href="#documentos" class="nav-btn">Documentos de Matrícula</a>
+            <a href="#solicitacao" class="nav-btn">Solicitação de Documentos</a>
+            <a href="#regime" class="nav-btn">Regime Domiciliar</a>
+            <a href="#financeiro" class="nav-btn">Financeiro</a>
+            <a href="#outros" class="nav-btn">Outros Serviços</a>
+            <a href="#chamados" class="nav-btn">Chamados & E-mails</a>
+        </div>
+
+        <div id="acesso" class="content-section">
+            <h2>Acesso à Central do Aluno & Ferramentas</h2>
+            
+            <p class="link-access">Link de Acesso Principal: <a href="https://aluno.uninove.br/seu/CENTRAL/aluno/">https://aluno.uninove.br/seu/CENTRAL/aluno/</a></p>
+
+            <h3>ACESSO / CRIAÇÃO DE SENHA</h3>
+            <p>Os alunos devem usar o link da central do aluno para fazer a **criação da senha de primeiro acesso** ou **redefinição** em caso de esquecimento/perda.</p>
+            <ul>
+                <li><strong>Procedimento:</strong> Acesse o link &rarr; Clique em **Esqueci minha senha / Primeiro acesso**.</li>
+                <li>O aluno deve preencher as informações conforme consta em sua matrícula.</li>
+            </ul>
+
+            <h3>CARTÃO RA - CRACHÁ DO ALUNO</h3>
+            <ul>
+                <li>Disponibilizado pela central do aluno em **modelo digital**.</li>
+                <li>Contém nome, RA e QRCODE de acesso, podendo ser usado como identificação de estudante.</li>
+            </ul>
+
+            <h3>E-MAIL DO ALUNO GOOGLE-UNI9</h3>
+            <ul>
+                <li>Disponível para criação na central do aluno (seção "g-mail google uni9").</li>
+                <li>O aluno possui acesso no decorrer acadêmico; após a formação, o e-mail é desativado automaticamente.</li>
+            </ul>
+
+            <h3>BOLETIM</h3>
+            <ul>
+                <li>Apresenta o rendimento acadêmico: disciplinas/regime, série/turma, **notas, faltas e limite de faltas**.</li>
+                <li>Acesse em: Central do Aluno &rarr; Boletim.</li>
+            </ul>
+
+            <h3>HORÁRIO DO ALUNO</h3>
+            <ul>
+                <li>Apresenta a rotina acadêmica: dias, horários e turnos de aulas, turma, prazos de cada módulo e professores.</li>
+                <li>Acesse em: Central do Aluno &rarr; Horário do Aluno.</li>
+            </ul>
+
+            <h3>ATIVIDADES COMPLEMENTARES (AC)</h3>
+            <p>São obrigatórias e visam enriquecer a experiência e ampliar conhecimentos, conforme diretrizes do MEC.</p>
+            <ul>
+                <li><strong>Cursos Válidos:</strong> Devem ser relacionados à área de graduação (Ex: FGV, Fundação Bradesco, Sebrae, CIEE, entre outras).</li>
+                <li><strong>Acúmulo de Horas:</strong> Também é possível participar da **AAPA** e de **palestras** promovidas pela UNINOVE.</li>
+                <li><strong>Consultar Horas:</strong> Central do Aluno &rarr; Meus Cursos &rarr; Atividades Complementares &rarr; Conta Corrente.</li>
+                <li><strong>Entregar AC:</strong> Minha Secretaria &rarr; Minhas Solicitações &rarr; Fazer Solicitação &rarr; **Entrega de Atividades Complementares**.</li>
+                <li><strong>Acompanhar Status:</strong> Minha Secretaria &rarr; Minhas Solicitações &rarr; Status da Solicitação.</li>
+            </ul>
+            
+            <h3>CALENDÁRIO DE AULAS</h3>
+            <ul>
+                <li>Apresenta: datas, horários, andares, salas e professores.</li>
+                <li>Informa a disponibilidade e o acesso a aula online/telepresencial/ao vivo.</li>
+                <li>Acesse em: Central do Aluno &rarr; Calendário de Aulas.</li>
+            </ul>
+
+            <h3>AAPA (Apoio ao Aluno)</h3>
+            <ul>
+                <li>Apresenta informações acadêmicas do curso: disciplinas presenciais/EAD, cursos de extensão, palestras, prazos, orientação TCC/Projetos e disciplinas cursadas.</li>
+                <li>Acesse em: Central do Aluno &rarr; AAPA.</li>
+            </ul>
+            
+            <h3>AVA (Ambiente Virtual de Aprendizagem)</h3>
+            <ul>
+                <li>Informações acadêmicas do curso **EAD**: módulos, porcentagem estudada, prazos, fóruns, notas, atividades, chat com o tutor, etc.</li>
+                <li>Acesse em: Central do Aluno &rarr; AVA.</li>
+            </ul>
+
+            <h3>DEPENDÊNCIAS</h3>
+            <ul>
+                <li>O aluno deve acompanhar a disponibilização das disciplinas em: Central do Aluno &rarr; Minha Secretaria &rarr; Matrícula Dependência.</li>
+                <li>Em caso de dúvidas, entrar em contato com a **coordenação**.</li>
+            </ul>
+            <a href="#top" class="back-to-top">Topo &uarr;</a>
+        </div>
+
+        <div id="documentos" class="content-section">
+            <h2>Documentos de Matrícula (Entrega Online)</h2>
+            <p class="link-access">Link para Entrega de Documentos: Central do Aluno &rarr; Minha Secretaria &rarr; Minhas Solicitações &rarr; Fazer Solicitação &rarr; **Entrega Online de Documentos**.</p>
+            
+            <h3>DOCUMENTOS PESSOAIS</h3>
+            <ul>
+                <li>**CARTEIRA DE IDENTIDADE (RG):** CNH não é aceita como RG, somente como CPF.</li>
+                <li>**CPF DO ALUNO OU RESPONSÁVEL.**</li>
+                <li>**CERTIDÃO DE CASAMENTO OU CERTIDÃO DE NASCIMENTO.**</li>
+                <li>**COMPROVANTE DE RESIDÊNCIA.**</li>
+            </ul>
+
+            <h3>DOCUMENTOS DE CONCLUSÃO DO ENSINO MÉDIO</h3>
+            <ul>
+                <li>**DECLARAÇÃO DE CONCLUSÃO DO ENSINO MÉDIO** (Se houver Histórico e Certificado, não é necessário).</li>
+                <li>**HISTÓRICO ESCOLAR DO ENSINO MÉDIO.**</li>
+                <li>**CERTIFICADO DE CONCLUSÃO DE ENSINO MÉDIO.**</li>
+                <li>**LAUDA/GDAE DO ENSINO MÉDIO:** Publicação oficial que comprova a conclusão.</li>
+            </ul>
+
+            <div class="alert">
+                <p><strong>REGRAS GERAIS PARA ENVIO:</strong></p>
+                <ul>
+                    <li>Os documentos devem ser encaminhados **DIGITALIZADOS em PDF**.</li>
+                    <li>O nome do arquivo não pode ultrapassar **50 caracteres** e o tamanho máximo é de **10 MB**.</li>
+                    <li>**Prazo de análise:** 10 dias úteis.</li>
+                </ul>
+                <p><strong>Acompanhamento:</strong> Central do Aluno &rarr; Minha Secretaria &rarr; Minhas Solicitações &rarr; Status da Solicitação.</p>
+            </div>
+            <a href="#top" class="back-to-top">Topo &uarr;</a>
+        </div>
+
+        <div id="solicitacao" class="content-section">
+            <h2>Solicitação de Documentos (Gerais)</h2>
+            <p class="link-access">Procedimento Padrão: Central do Aluno &rarr; Minha Secretaria &rarr; Minhas Solicitações &rarr; **Fazer Solicitação**.</p>
+
+            <h3>ATESTADO DE MATRÍCULA DIGITALIZADO (Gratuito/Semestre)</h3>
+            <ul>
+                <li>Contém assinaturas digitalizadas e código de autenticidade.</li>
+                <li>**Disponibilidade:** Em até **7 dias úteis** (para impressão na Central do Aluno).</li>
+                <li>Disponível para Pós-Graduação.</li>
+            </ul>
+
+            <h3>ATESTADO DE REGULARIDADE FINANCEIRA (Custo de Emissão)</h3>
+            <ul>
+                <li>Comprova a situação financeira do aluno (papel timbrado, CNPJ).</li>
+                <li><strong>Prazo:</strong> Após **20 dias úteis** da solicitação e pagamento, o aluno deve comparecer à secretaria para retirada.</li>
+            </ul>
+
+            <h3>CONTEÚDO PROGRAMÁTICO (Ementa, Cadeiras) (Custo de Emissão)</h3>
+            <ul>
+                <li>Documento com o conteúdo de cada disciplina cursada e aprovada.</li>
+                <li>**Prazo de Emissão:** 30 dias úteis (documento digital).</li>
+                <li>**Prazo para Retirada:** 45 dias úteis.</li>
+            </ul>
+
+            <h3>HISTÓRICO ESCOLAR (Custo a partir da 2ª via)</h3>
+            <ul>
+                <li>Apresenta: curso, grade curricular, carga horária, desempenho acadêmico (notas, situação final, ENADE).</li>
+                <li>**Prazo de Emissão:** 45 dias úteis.</li>
+                <li>**Prazo para Retirada:** 45 dias úteis (presencial no campus).</li>
+            </ul>
+
+            <h3>HISTÓRICO E CERTIFICADO DE CONCLUSÃO (FORMADO) (1ª via Gratuita)</h3>
+            <ul>
+                <li>Emitido para alunos **formados**. Contém histórico e certificado, além da data de Colação de Grau.</li>
+                <li>**Prazo para Emissão:** 60 dias úteis.</li>
+                <li>A 1ª via é gratuita.</li>
+            </ul>
+            <p class="alert"><strong>Acompanhamento de Solicitações:</strong> Central do Aluno &rarr; Minha Secretaria &rarr; Minhas Solicitações &rarr; Status da Solicitação.</p>
+            <a href="#top" class="back-to-top">Topo &uarr;</a>
+        </div>
+        
+        <div id="regime" class="content-section">
+            <h2>Regime Domiciliar e Justificativa de Faltas</h2>
+            
+            <h3>AFASTAMENTO MÉDICO (Regime Domiciliar)</h3>
+            <ul>
+                <li><strong>Envio:</strong> Central do Aluno &rarr; Minha Secretaria &rarr; Minhas Solicitações &rarr; Fazer Solicitação &rarr; **Regime Domiciliar**.</li>
+                <li><strong>Atestado deve conter:</strong> Papel timbrado, Endereço do estabelecimento, Data de início/término, Carimbo com identificação e CRM do médico (ativo), Assinatura.</li>
+                <li>O atestado deve ser entregue em **48 horas** após a data final do afastamento.</li>
+                <li>Consultar regras na **Resolução UNINOVE nº 007 de 05/02/2009**.</li>
+            </ul>
+
+            <h3>LICENÇA MATERNIDADE</h3>
+            <ul>
+                <li>Regras para entrega do atestado médico na **Resolução UNINOVE nº 006 de 05/02/2009**.</li>
+            </ul>
+            <a href="#top" class="back-to-top">Topo &uarr;</a>
+        </div>
+
+        <div id="financeiro" class="content-section">
+            <h2>Financeiro</h2>
+            <p class="link-access">Link Principal: <a href="https://aluno.uninove.br/seu/CENTRAL/aluno/">Central do Aluno</a></p>
+
+            <h3>EXTRATO FINANCEIRO</h3>
+            <ul>
+                <li>Apresenta a situação financeira: parcelas/MAT ou MES, referência semestre/ano, vencimento, valor e data de pagamento.</li>
+                <li>**Atenção:** Sempre verificar informações na Central do Aluno, exceto em ocasiões de bloqueio.</li>
+            </ul>
+
+            <h3>BOLETO ON-LINE</h3>
+            <ul>
+                <li>Não é enviado pelo Correio. Deve ser impresso na Central do Aluno.</li>
+                <li><strong>Geração:</strong> Minha Secretaria &rarr; Minhas Finanças &rarr; Boleto &rarr; Gerar boleto.</li>
+                <li>O pagamento deve ser feito na rede bancária ou Internet Banking.</li>
+            </ul>
+
+            <h3>NEGOCIAÇÃO DE DÉBITOS</h3>
+            <ul>
+                <li>Processo de negociação de valores em atraso.</li>
+                <li><strong>Procedimento:</strong> Central do Aluno &rarr; Minha Secretaria &rarr; Minhas Finanças &rarr; **Negociação de Débitos**.</li>
+                <li>Verificar os títulos, selecionar e clicar em "Negociar Valores".</li>
+            </ul>
+
+            <h3>REEMBOLSO</h3>
+            <ul>
+                <li>Para: Desistência de matrícula, pagamento duplicado/errado, valores pagos com bolsas.</li>
+                <li><strong>Solicitação:</strong> Central do Aluno &rarr; Minha Secretaria &rarr; Minhas Solicitações &rarr; Fazer Solicitação &rarr; **Reembolso**.</li>
+                <li><strong>Análise:</strong> Sem prazo. Se deferido (aceito), aguardar **30 dias úteis** para reembolso.</li>
+            </ul>
+
+            <h3>CHEQUES DEVOLVIDOS</h3>
+            <ul>
+                <li>O aluno deve **obrigatoriamente comparecer à secretaria** do campus onde o cheque foi entregue.</li>
+                <li>**Formas de Pagamento (Resgate):** Em espécie (dinheiro) à vista ou cartão de débito à vista.</li>
+                <li>Quaisquer outras pendências financeiras só poderão ser negociadas após o resgate de todos os cheques devolvidos.</li>
+            </ul>
+            <a href="#top" class="back-to-top">Topo &uarr;</a>
+        </div>
+        
+        <div id="outros" class="content-section">
+            <h2>Outros Serviços</h2>
+            
+            <h3>TRANSPORTE ESCOLAR (SPTrans - EMTU)</h3>
+            <ul>
+                <li>Benefício de meia tarifa (governamental) para estudantes matriculados no curso **presencial**.</li>
+                <li>É necessário ter os documentos de matrícula entregues em prontuário.</li>
+                <li><strong>Solicitação:</strong> Central do Aluno &rarr; Minha Secretária &rarr; Meus Benefícios &rarr; **SPTrans - EMTU**.</li>
+                <li>**Atenção:** É necessário fazer a **revalidação do passe em todos os semestres**.</li>
+                <li>Para outras empresas (AESA, BEM, etc.), o discente deve verificar os processos diretamente com a empresa.</li>
+            </ul>
+
+            <h3>ESTÁGIO EXTRACURRICULAR</h3>
+            <ul>
+                <li>Estágio remunerado em empresas externas (CIEE, NUBE, etc.).</li>
+                <li>Exemplos de documentos de estágios: <a href="https://www.uninove.br/informativos/estagio-e-carreira" target="_blank">https://www.uninove.br/informativos/estagio-e-carreira</a>.</li>
+                <li><strong>Encaminhamento de Contratos:</strong> Central do Aluno &rarr; Meus Links &rarr; **Estágio Extracurricular**.</li>
+            </ul>
+            <a href="#top" class="back-to-top">Topo &uarr;</a>
+        </div>
+        
+        <div id="chamados" class="content-section">
+            <h2>Exemplos de Chamados e E-mails</h2>
+            
+            <h3>CHAMADO FALE COM A COORDENAÇÃO</h3>
+            <p><strong>Procedimento:</strong> Central do Aluno &rarr; FALE COM A COORDENAÇÃO &rarr; Crie e Acompanhe seu chamado.</p>
+            <p>Deve ser informado: nome completo, CPF, telefone, e-mail e relatar o assunto de forma clara. **Inserir prints e/ou documentos antes do envio!**</p>
+            <div class="example-box">
+                Prezados(as), boa tarde! Bom dia! Boa noite!
+                
+                Aluno (a) entrou em contato ***(Descreva o caso)
+                
+                Segue anexo das informações, comprovantes, documentos etc.
+                
+                Poderiam verificar e auxiliar, por gentileza?
+                
+                CPF:
+                E-mail:
+                Telefone:
+                
+                Atenciosamente,
+                (Nome) Obs. Pode inserir o primeiro nome e a inicial do sobrenome.
+            </div>
+
+            <h3>EXEMPLO DE E-MAIL (CRU MONITORES)</h3>
+            <div class="example-box">
+                Prezados(as), bom dia, boa tarde, boa noite!
+                
+                (Descreva o caso ou a solicitação de forma clara e objetiva).
+                Podem verificar e auxiliar, por gentileza?
+                
+                (Se necessário, inserir prints, imagens e anexos em PDF)
+                
+                CPF: 000.000.000-00
+                E-mail: teste@teste.com
+                Telefone: 119988-5588
+                
+                Atenciosamente,
+                (Nome).
+                
+                (Assinatura do colaborador)
+            </div>
+            <a href="#top" class="back-to-top">Topo &uarr;</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
